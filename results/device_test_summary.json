@@ -1,0 +1,126 @@
+{
+  "parameter_log": {
+    "ambang": 0.5,
+    "konfirmasi": 1,
+    "cooldown_ms": 5000,
+    "stride_sampel": 50
+  },
+  "sesi_teranalisis": 64,
+  "baris_w": 901,
+  "baris_a": 60,
+  "fall_per_percobaan": {
+    "subjek": "Gabungan",
+    "skenario": "Gabungan",
+    "percobaan": 60,
+    "terdeteksi": 60,
+    "tidak_terdeteksi": 0,
+    "proporsi_terdeteksi": 1.0
+  },
+  "adl_per_inferensi": {
+    "subjek": "Gabungan",
+    "sesi": 4,
+    "inferensi": 423,
+    "tn_inferensi": 423,
+    "fp_inferensi": 0,
+    "fpr_inferensi": 0.0
+  },
+  "matriks_konfusi_sesi": [
+    {
+      "kelas_acuan": "FALL",
+      "prediksi_FALL": 60,
+      "prediksi_ADL": 0,
+      "jumlah_sesi": 60
+    },
+    {
+      "kelas_acuan": "ADL",
+      "prediksi_FALL": 0,
+      "prediksi_ADL": 4,
+      "jumlah_sesi": 4
+    }
+  ],
+  "proporsi_sesi_tepat": 1.0,
+  "waktu_inferensi": [
+    {
+      "kelas_acuan": "FALL",
+      "ukuran": "infer_ms",
+      "n": 478,
+      "mean": 17.894142259414224,
+      "median": 17.9,
+      "sd": 0.07748129315527894,
+      "min": 17.8,
+      "max": 18.4,
+      "p95": 17.9
+    },
+    {
+      "kelas_acuan": "ADL",
+      "ukuran": "infer_ms",
+      "n": 423,
+      "mean": 17.892198581560283,
+      "median": 17.9,
+      "sd": 0.026851148366491592,
+      "min": 17.8,
+      "max": 17.9,
+      "p95": 17.9
+    },
+    {
+      "kelas_acuan": "Gabungan",
+      "ukuran": "infer_ms",
+      "n": 901,
+      "mean": 17.893229744728078,
+      "median": 17.9,
+      "sd": 0.0593361557647167,
+      "min": 17.8,
+      "max": 18.4,
+      "p95": 17.9
+    }
+  ],
+  "alarm_adl": {
+    "kelas_acuan": "ADL",
+    "subjek": "Gabungan",
+    "sesi": 4,
+    "sesi_dengan_pemicu": 0,
+    "n_a": 0,
+    "header_ke_w_akhir_ms": 420422,
+    "rentang_w_ms": 419000,
+    "pemicu_palsu_per_jam": 0.0
+  },
+  "cakupan_header_ke_w_akhir_ms": {
+    "FALL": {
+      "n": 60,
+      "mean": 7328.1,
+      "median": 7431.5,
+      "sd": 1306.7538989964303,
+      "min": 4533,
+      "max": 10581,
+      "p95": 9289.55
+    },
+    "ADL": {
+      "n": 4,
+      "mean": 105105.5,
+      "median": 105180.0,
+      "sd": 5475.2230700371165,
+      "min": 98631,
+      "max": 111431,
+      "p95": 110793.2
+    }
+  },
+  "header_ke_a_pertama_ms": {
+    "n": 60,
+    "mean": 4744.433333333333,
+    "median": 4757.0,
+    "sd": 926.3302549538895,
+    "min": 3082,
+    "max": 8581,
+    "p95": 5891.999999999999
+  },
+  "a_terakhir_ke_w_akhir_ms": {
+    "n": 60,
+    "mean": 2583.6666666666665,
+    "median": 3000.0,
+    "sd": 926.0851933330619,
+    "min": 0,
+    "max": 4000,
+    "p95": 4000.0
+  },
+  "sha256_register": "ffafa14facbce449ed4d11c522adfc38de91d2ff00a2799e0d5d30b2376a64dc"
+}

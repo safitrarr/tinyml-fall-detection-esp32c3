@@ -1,0 +1,44 @@
+# Ignore all files by default
+*
+!*/
+
+# Project configuration
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+# Documentation and figures
+!/docs/*.md
+!/docs/figures/*.png
+!/docs/figures/*.jpg
+
+# Firmware
+!/firmware/*/*.ino
+!/firmware/fall_detection/model_data.h
+!/firmware/fall_detection/scaler.h
+
+# Trained models
+!/models/*.keras
+!/models/*.tflite
+
+# Notebook and scripts
+!/notebooks/fall_detection_cnn_cf.ipynb
+!/scripts/*.py
+
+# Aggregate research results
+!/results/device_test_summary.json
+!/results/inference_timing_statistics.csv
+!/results/session_confusion_matrix.csv
+!/results/figures/*.png
+
+# Private data and local environment
+/data/
+/private_data/
+/runs/
+/build/
+/_review/
+/.venv/
+/docs/figures/sources/
+**/__pycache__/
+**/test_vectors.h
+.env

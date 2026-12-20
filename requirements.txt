@@ -1,0 +1,12 @@
+# Observed host versions used for limited verification (Python 3.12.2).
+# These are not a recovered lockfile of the original Colab training environment.
+numpy==2.1.1
+pandas==2.3.3
+matplotlib==3.11.2
+tensorflow==2.19.0
+keras==3.10.0
+# Additional notebook requirements; original training versions are unverified.
+scipy
+scikit-learn
+jupyterlab
+# ai-edge-litert is optional; the notebook falls back to tf.lite.Interpreter.
